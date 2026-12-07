@@ -1,0 +1,514 @@
+/* KONTEN HALAMAN */
+.page-content {
+    padding: 20px 24px 28px;
+}
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.page-heading h1 {
+    margin: 0 0 5px;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.page-heading p {
+    margin: 0;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+}
+
+/* EMPAT KARTU RINGKASAN */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.stat-card {
+    min-width: 0;
+    min-height: 125px;
+    padding: 17px 12px 13px;
+    border: 1px solid #f0f1f2;
+    border-radius: 15px;
+    background: var(--color-card);
+    box-shadow: 0 2px 4px rgba(31, 41, 55, 0.08);
+    text-align: center;
+}
+
+.stat-label {
+    margin: 0 0 12px;
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.stat-card h2 {
+    margin: 0 0 13px;
+    color: #080808;
+    font-size: clamp(16px, 1.4vw, 21px);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.stat-change {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.stat-indicator {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.stat-indicator.positive {
+    color: var(--color-primary);
+    background: var(--color-secondary);
+}
+
+.stat-indicator.negative {
+    color: var(--color-error);
+    background: #fce1e1;
+}
+
+.stat-period {
+    color: var(--color-text-secondary);
+    font-weight: 400;
+}
+
+/* KARTU GRAFIK DAN DISTRIBUSI */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(300px, 0.9fr);
+    gap: 10px;
+    align-items: stretch;
+    margin-bottom: 16px;
+}
+
+.content-card {
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #f0f1f2;
+    border-radius: 16px;
+    background: var(--color-card);
+    box-shadow: 0 2px 4px rgba(31, 41, 55, 0.07);
+}
+
+.card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+    padding-left: 6px;
+}
+
+.card-heading h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* FILTER TAHUN */
+.chart-filters select {
+    min-width: 68px;
+    height: 30px;
+    padding: 0 20px 0 8px;
+    border: 1.5px solid var(--color-primary-light);
+    border-radius: 8px;
+    outline-color: var(--color-primary-light);
+    background-color: var(--color-card);
+    background-position: right 6px center;
+    color: var(--color-primary);
+    font-family: var(--font-family);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* LEGENDA GRAFIK */
+.chart-legend {
+    display: flex;
+    justify-content: flex-end;
+    gap: 18px;
+    margin-bottom: 8px;
+    font-size: 12px;
+}
+
+.chart-legend span,
+.distribution-name {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    flex: 0 0 10px;
+    border-radius: 50%;
+}
+
+.savings-dot,
+.wajib-dot {
+    background: var(--color-primary);
+}
+
+.loans-dot,
+.pokok-dot {
+    background: #a8cfc3;
+}
+
+.sukarela-dot {
+    background: var(--color-secondary);
+}
+
+/* GRAFIK SIMPANAN DAN PINJAMAN */
+.line-chart {
+    width: 100%;
+    overflow: hidden;
+}
+
+.line-chart svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.chart-grid-lines line {
+    stroke: var(--color-border);
+    stroke-width: 1;
+}
+
+.chart-axis-labels {
+    fill: var(--color-text-secondary);
+    font-family: var(--font-family);
+    font-size: 12px;
+}
+
+.savings-line,
+.loans-line {
+    fill: none;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.savings-line {
+    stroke: var(--color-primary);
+}
+
+.loans-line {
+    stroke: #a8cfc3;
+}
+
+.savings-points {
+    fill: var(--color-primary);
+}
+
+.loans-points {
+    fill: #a8cfc3;
+}
+
+/* DISTRIBUSI JENIS SIMPANAN */
+.distribution-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 0 4px;
+}
+
+.donut-chart {
+    position: relative;
+    width: min(185px, 70%);
+    aspect-ratio: 1;
+    flex-shrink: 0;
+    margin: 0 auto 8px;
+    overflow: visible;
+    border-radius: 50%;
+    background: conic-gradient(
+        var(--color-primary) 0% 15%,
+        var(--color-primary-light) 15% 70%,
+        var(--color-secondary) 70% 100%
+    );
+}
+
+.donut-chart::before {
+    position: absolute;
+    inset: 24%;
+    border-radius: 50%;
+    background: var(--color-card);
+    content: "";
+    pointer-events: none;
+}
+
+.donut-center {
+    position: absolute;
+    z-index: 1;
+    inset: 24%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    pointer-events: none;
+}
+
+.donut-center span {
+    margin-bottom: 3px;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+}
+
+.donut-center strong {
+    font-size: 16px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Tooltip sederhana untuk diagram */
+.donut-tooltip {
+    position: absolute;
+    z-index: 2;
+    display: block;
+    width: 33%;
+    height: 33%;
+    overflow: hidden;
+    border-radius: 8px;
+    color: transparent;
+    font-size: 0;
+    cursor: pointer;
+}
+
+.tooltip-pokok {
+    top: 8%;
+    right: 8%;
+}
+
+.tooltip-wajib {
+    right: 5%;
+    bottom: 12%;
+}
+
+.tooltip-sukarela {
+    top: 35%;
+    left: 5%;
+}
+
+.donut-tooltip:hover {
+    z-index: 10;
+    width: max-content;
+    height: auto;
+    max-width: 180px;
+    overflow: visible;
+    padding: 10px 12px;
+    border: 1px solid var(--color-secondary);
+    border-radius: 8px;
+    background: var(--color-white);
+    color: var(--color-text-primary);
+    font-size: 12px;
+    line-height: 1.7;
+    box-shadow: 0 4px 12px rgba(31, 41, 55, 0.12);
+}
+
+.donut-tooltip:hover strong {
+    color: var(--color-primary);
+    font-size: 13px;
+}
+
+.distribution-legend {
+    width: 100%;
+}
+
+.distribution-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 32px;
+    padding: 6px 10px;
+    color: var(--color-text-primary);
+    font-size: 12px;
+}
+
+.distribution-item strong {
+    color: var(--color-text-primary);
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* AKTIVITAS TERBARU */
+.activity-card {
+    margin-bottom: 0;
+}
+
+.activity-card .card-heading {
+    margin-bottom: 16px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.activity-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.activity-table thead {
+    background: #e5e7eb;
+}
+
+.activity-table th {
+    padding: 10px 9px;
+    color: var(--color-text-primary);
+    font-size: 13px;
+    font-weight: 400;
+    text-align: left;
+}
+
+.activity-table td {
+    padding: 12px 9px;
+    border-bottom: 1px solid #f0f1f2;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    text-align: left;
+}
+
+.type-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 9px;
+    font-size: 12px;
+}
+
+.savings-badge {
+    background: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+.loan-badge {
+    background: #fce1e1;
+    color: var(--color-error);
+}
+
+.member-badge {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+/* RESPONSIVE */
+@media (min-width: 1500px) {
+    .page-content {
+        padding: 24px 28px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: minmax(0, 1.35fr) minmax(320px, 0.9fr);
+    }
+}
+
+@media (max-width: 1100px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .distribution-main {
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .distribution-legend {
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 650px) {
+    .sidebar {
+        width: 155px;
+    }
+
+    .sidebar-brand {
+        padding: 0 12px;
+        font-size: 16px;
+    }
+
+    .menu-link {
+        gap: 8px;
+        padding: 0 10px;
+        font-size: 12px;
+    }
+
+    .main-area {
+        margin-left: 155px;
+    }
+
+    .topbar {
+        padding: 0 12px;
+    }
+
+    .topbar-search {
+        width: 55%;
+    }
+
+    .calendar-icon,
+    .topbar-date {
+        display: none;
+    }
+
+    .profile-area {
+        padding-left: 0;
+        border-left: 0;
+    }
+
+    .profile-icon {
+        width: 28px;
+        height: 28px;
+        padding: 3px;
+    }
+
+    .profile-name {
+        max-width: 75px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .page-content {
+        padding: 14px 10px;
+    }
+
+    .stats-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .stat-card h2 {
+        font-size: 19px;
+    }
+
+    .distribution-main {
+        flex-direction: column;
+    }
+}

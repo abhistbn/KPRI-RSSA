@@ -1,0 +1,349 @@
+
+.tambah-anggota-page {
+    width: 100%;
+    color: var(--color-text-primary);
+    font-size: 13px;
+}
+
+.tambah-anggota-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.tambah-anggota-heading h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+.breadcrumb a {
+    color: var(--color-text-secondary);
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: var(--color-primary);
+    text-decoration: underline;
+}
+
+.breadcrumb span:last-child {
+    color: var(--color-text-primary);
+}
+
+.form-section {
+    min-width: 0;
+    margin-bottom: 12px;
+    padding: 16px 20px;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(20, 40, 35, 0.06);
+}
+
+.form-section h2 {
+    margin: 0 0 12px;
+    padding-left: 11px;
+    border-left: 2px solid var(--color-primary);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 24px;
+    row-gap: 10px;
+    align-items: start;
+}
+
+.form-grid .field-alamat {
+    grid-column: 2;
+    grid-row: 4;
+}
+
+.form-columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+}
+
+.form-column {
+    min-width: 0;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    margin-bottom: 10px;
+}
+
+.form-field:last-child {
+    margin-bottom: 0;
+}
+
+.form-field label {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.required-mark {
+    margin-left: 2px;
+    color: #dc2626;
+    font-weight: 700;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    min-height: 36px;
+    padding: 7px 11px;
+    border: 1px solid var(--color-border);
+    border-radius: 7px;
+    background: var(--color-white);
+    color: var(--color-text-primary);
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.form-field textarea {
+    min-height: 68px;
+    resize: vertical;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: 2px solid var(--color-primary-light);
+    outline-offset: 1px;
+    border-color: var(--color-primary);
+}
+
+.form-field input[readonly] {
+    background: var(--color-background);
+    color: var(--color-text-secondary);
+    cursor: default;
+}
+
+.form-field small {
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.currency-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.currency-prefix {
+    position: absolute;
+    left: 12px;
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    pointer-events: none;
+}
+
+.currency-input-wrapper input {
+    padding-left: 39px;
+    font-variant-numeric: tabular-nums;
+}
+
+.info-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    padding: 9px 12px;
+    border-radius: 7px;
+    background: #dff2eb;
+    color: #08765f;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.info-icon {
+    display: inline-flex;
+    flex: 0 0 18px;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #087f68;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.deduction-option {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 10px 0;
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+.deduction-option input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.custom-check {
+    display: inline-flex;
+    flex: 0 0 17px;
+    align-items: center;
+    justify-content: center;
+    width: 17px;
+    height: 17px;
+    border: 2px solid #7b8790;
+    border-radius: 50%;
+    background: #fff;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.deduction-option input:checked + .custom-check {
+    border: 5px solid var(--color-primary);
+    background: #fff;
+}
+
+.deduction-option input:focus-visible + .custom-check {
+    outline: 2px solid var(--color-primary-light);
+    outline-offset: 3px;
+}
+
+.form-alert {
+    margin-bottom: 14px;
+    padding: 12px 16px;
+    border: 1px solid #f0a5a5;
+    border-radius: 8px;
+    background: #fff1f1;
+    color: #b42323;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.form-alert strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-alert ul {
+    margin: 5px 0 0;
+    padding-left: 20px;
+}
+
+.form-alert li + li {
+    margin-top: 3px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin: 14px 0 20px;
+}
+
+.btn-batal,
+.btn-simpan {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 38px;
+    padding: 8px 22px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.btn-batal {
+    border: 1px solid var(--color-primary);
+    background: transparent;
+    color: var(--color-primary);
+}
+
+.btn-simpan {
+    border: 1px solid var(--color-primary);
+    background: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-batal:hover {
+    background: var(--color-primary-light);
+}
+
+.btn-simpan:hover {
+    opacity: 0.9;
+}
+
+.btn-batal:focus-visible,
+.btn-simpan:focus-visible {
+    outline: 2px solid var(--color-primary-light);
+    outline-offset: 2px;
+}
+
+@media (max-width: 1000px) {
+    .form-columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .tambah-anggota-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .form-section {
+        padding: 14px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        row-gap: 10px;
+    }
+
+    .form-grid .field-alamat {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .form-actions {
+        flex-wrap: wrap;
+    }
+
+    .btn-batal,
+    .btn-simpan {
+        flex: 1;
+    }
+}
